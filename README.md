@@ -10,9 +10,11 @@
 
 <img width="1280" height="1000" alt="RC63_Character_Select" src="https://github.com/user-attachments/assets/d61a519d-87a3-48ee-8f81-bce986788c18" />
 
+<img width="1280" height="1000" alt="RC79_Visual_Proofs" src="https://github.com/user-attachments/assets/ef380611-3862-4cf5-95da-b806908cb106" />
+
 **BE ADVISED: THE PATCH TAKES 2-3 MINUTES TO COMPLETE**
 
-**CDI NOW BOOTS ON DREAMCAST AND PLAYS. UNTESTED ON GDEMU, BUT SHOULD WORK**
+**CDI BOOTS ON DREAMCAST DISC & GDEMU**
 *NOTE: THIS CURRENTLY REQUIRES A CDI VERSION OF THE GAME TO RUN THE PATCHER*
 
 **CREDIT TO YZB. THIS BUILD USES THEIR COMPRESSION ENGINE RELEASE**
