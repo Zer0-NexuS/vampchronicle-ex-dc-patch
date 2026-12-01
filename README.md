@@ -29,12 +29,10 @@ HOW TO SELECT
   moving to another character resets the choice.
 
 TODO:
-1. Debug playthrough's.
-2. Memory overlap caused Dee's ending to hang. *RC7.4 FIXED NOT CONFIRMED* **(Reported by ShinMamoruX)**
-3. Create working patch for GDI only version.
+1. Bug hunt.
 
 ADDITIONS INCLUDED IN THIS BUILD
-1. Imported USA names (7.1).
+1. Imported USA names (7.9).
 2. Replaced gold English glyphs with blue glyphs. Added Auto-Load tranlation. 
 3. Playable Dee, with the CPS2 character graphics/data, special/super
    controller, guard animation, teleport and sword/effect corrections.
